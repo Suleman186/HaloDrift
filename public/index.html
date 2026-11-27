@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Halo Drift</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+<canvas id="c" width="540" height="720"></canvas>
+<div class="ov" id="start"><div class="in">
+<h1>HALO<br><span>DRIFT</span></h1>
+<p>You orbit a dying star on three rings. <b>Switch rings</b> to slip through the gaps in the red arcs,
+<b>reverse direction</b> to buy time, and collect shards to build a combo.</p>
+<p><b>← →</b> or <b>A D</b> switch ring &nbsp;·&nbsp; <b>Space</b> reverse &nbsp;·&nbsp; Touch: tap sides
+to switch, tap top to reverse</p>
+<button class="cta" id="go">Press ENTER or SPACE to Start</button>
+</div></div>
+<div class="ov hide" id="over"><div class="in">
+<h1>SIGNAL<br><span>LOST</span></h1>
+<div class="big" id="fs">0</div>
+<div class="meta" id="det"></div>
+<ol id="board"></ol>
+<button class="cta" id="re">Press R to Play Again</button>
+</div></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
